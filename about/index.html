@@ -1,125 +1,70 @@
-
 <!DOCTYPE html>
 <html lang="en">
 <head>
-  <!-- Google tag (gtag.js) -->
-<script async src="https://www.googletagmanager.com/gtag/js?id=G-ZDXHP2GFPJ"></script>
-<script>
-  window.dataLayer = window.dataLayer || [];
-  function gtag(){dataLayer.push(arguments);}
-  gtag('js', new Date());
-
-  gtag('config', 'G-ZDXHP2GFPJ');
-</script>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <meta name="description" content="Learn about Tangeni Hatutale, a mechanical engineering student interested in mechatronics, industrial automation, electronics and software.">
-  <title>About Me | TheTangentExpert</title>
+  <meta name="description" content="About Tangeni Hatutale and TheTangentExpert: engineering interests, practical experimentation and learning through building.">
+  <title>About | TheTangentExpert</title>
+  <link rel="icon" href="../assets/favicon.svg" type="image/svg+xml">
   <link rel="stylesheet" href="../style.css">
+  <link rel="stylesheet" href="../pages.css">
 </head>
 <body>
-   <header class="nav">
+  <header class="nav">
     <a class="brand" href="../index.html"><span class="brand-mark"><img src="../assets/icon.png" alt="" width="20" height="20"></span> TheTangentExpert</a>
-    <nav>
-      <a href="../index.html">Home</a>
-      <a href="../projects/index.html">Projects</a>
-      <a href="/index.html">About</a>
-      <a href="../support/index.html">Support</a>
-      <a class="nav-cta" href="../contact/index.html">Contact</a>
+    <nav aria-label="Main navigation">
+      <a href="../index.html">Home</a><a href="../projects/index.html">Projects</a><a href="../learning-c/index.html">Learning C</a><a href="index.html" aria-current="page">About</a><a href="../support/index.html">Support</a><a class="nav-cta" href="../contact/index.html">Contact</a>
     </nav>
-    <button class="menu" aria-label="Open menu">☰</button>
+    <button class="menu" type="button" aria-label="Open navigation menu" aria-expanded="false">☰</button>
   </header>
 
-  <main>
-    <section>
-      <p>ABOUT THE ENGINEER</p>
-      <h1>Curious by nature. Engineering by design.</h1>
-      <p>
-        I'm Tangeni Hatutale, a mechanical engineering student
-        interested in turning engineering theory into practical,
-        working solutions.
-      </p>
+  <main class="page-main">
+    <section class="page-hero">
+      <div class="page-hero-inner">
+        <p class="eyebrow"><span></span> ABOUT THE ENGINEER</p>
+        <h1>Curious by nature.<br><em>Engineering by design.</em></h1>
+        <p class="lead">I'm Tangeni Hatutale, a student and hands-on builder interested in turning engineering theory, software and practical experimentation into useful solutions.</p>
+        <div class="hero-actions"><a class="button primary" href="../projects/index.html">Explore my work ↗</a><a class="button ghost" href="../contact/index.html">Get in touch</a></div>
+      </div>
     </section>
 
-    <section>
-      <h2>My Engineering Interests</h2>
-      <article>
-        <h3>Mechanical Engineering</h3>
-        <p>
-          Understanding forces, motion, materials, fluid systems
-          and the engineering principles behind real-world machines.
-        </p>
-      </article>
+    <div class="page-content">
+      <section class="content-section">
+        <div class="content-heading"><h2>Areas of <em>curiosity.</em></h2><p>TheTangentExpert brings together several connected interests. The common thread is understanding how things work, then testing those ideas in practice.</p></div>
+        <div class="content-grid">
+          <article class="content-card"><p class="eyebrow">01 / MECHANICAL</p><h3>Mechanical Engineering</h3><p>Understanding forces, motion, materials, fluid systems and the engineering principles behind real-world machines.</p></article>
+          <article class="content-card"><p class="eyebrow">02 / MECHATRONICS</p><h3>Mechatronics and Automation</h3><p>Exploring the intersection of mechanical systems, electronics, sensors, actuators and control logic.</p></article>
+          <article class="content-card"><p class="eyebrow">03 / SOFTWARE</p><h3>Programming and Engineering Software</h3><p>Using code to solve problems, process information, automate tasks and develop practical engineering tools.</p></article>
+          <article class="content-card"><p class="eyebrow">04 / EXPERIMENTS</p><h3>Testing and Measurement</h3><p>Building small experiments, collecting measurements and comparing observed behaviour with theoretical expectations.</p></article>
+        </div>
+      </section>
 
-      <article>
-        <h3>Mechatronics and Automation</h3>
-        <p>
-          Exploring the intersection of mechanical systems,
-          electronics, sensors, actuators and control logic.
-        </p>
-      </article>
+      <section class="content-section page-columns">
+        <div><p class="eyebrow">THE METHOD</p><h2 style="font-size:clamp(2.4rem,5vw,4.8rem);line-height:.95;letter-spacing:-.06em;margin:0">Build. Measure.<br><em>Understand. Improve.</em></h2></div>
+        <ol class="number-list">
+          <li>Define the problem and identify its constraints.</li>
+          <li>Research the underlying engineering principles.</li>
+          <li>Design a solution and build a prototype.</li>
+          <li>Test performance and compare results with theory.</li>
+          <li>Document weaknesses and improve the design.</li>
+        </ol>
+      </section>
 
-      <article>
-        <h3>Programming and Engineering Software</h3>
-        <p>
-          Using software to solve problems, process information,
-          automate tasks and develop practical engineering tools.
-        </p>
-      </article>
-    </section>
+      <section class="content-section">
+        <div class="content-heading"><h2>Skills in <em>development.</em></h2><p>The portfolio is intended to show applied work and an honest record of learning. Skills grow through practice, documentation and iteration.</p></div>
+        <div class="content-grid">
+          <article class="content-card dark"><p class="eyebrow">ENGINEERING</p><h3>Practical analysis</h3><p>Mechanical principles, basic electronics, circuit measurements, technical documentation and structured problem-solving.</p></article>
+          <article class="content-card"><p class="eyebrow">COMPUTING</p><h3>Programming foundations</h3><p>Learning C and computer science concepts, alongside software development and engineering-oriented problem-solving.</p><a href="../learning-c/index.html">View the C learning log ↗</a></article>
+        </div>
+      </section>
 
-    <section>
-      <h2>How I Approach Engineering</h2>
-      <ol>
-        <li>Define the problem and its constraints.</li>
-        <li>Research the underlying engineering principles.</li>
-        <li>Design a solution and build a prototype.</li>
-        <li>Test performance and compare results with theory.</li>
-        <li>Document weaknesses and improve the design.</li>
-      </ol>
-    </section>
-
-    <section>
-      <h2>Skills and Technologies</h2>
-      <p>
-        My portfolio documents the tools and skills I develop
-        through practical work.
-      </p>
-      <ul>
-        <li>Mechanical engineering analysis</li>
-        <li>Arduino and basic electronics</li>
-        <li>Python and web development</li>
-        <li>Technical documentation and problem-solving</li>
-      </ul>
-      <p>
-        These areas reflect my interests and developing experience.
-        Specific project pages demonstrate the skills I have applied.
-      </p>
-    </section>
-
-    <section>
-      <h2>Beyond the Classroom</h2>
-      <p>
-        I value teamwork, leadership, structured problem-solving
-        and learning through experimentation. I am interested in
-        engineering projects that address practical challenges
-        and create opportunities for collaboration.
-      </p>
-    </section>
-
-    <section>
-      <h2>Let's Connect</h2>
-      <p>
-        I'm open to engineering internships, technical collaborations
-        and opportunities to learn from experienced engineers.
-      </p>
-      <a href="../contact/index.html">Get in touch →</a>
-    </section>
+      <section class="content-section">
+        <div class="learning-callout"><div><h3>Follow the work as it develops.</h3><p>Project pages include objectives, equipment, experiments, measurements, current limitations and the next steps.</p></div><a class="button" href="../projects/index.html">Browse projects ↗</a></div>
+      </section>
+    </div>
   </main>
 
-  <footer>
-    <p>&copy; 2026 TheTangentExpert</p>
-  </footer>
+  <footer class="page-footer"><span>∿ TheTangentExpert</span><span>Built with curiosity · © 2026</span><a href="../index.html">Back home ↑</a></footer>
   <script src="../script.js"></script>
 </body>
 </html>

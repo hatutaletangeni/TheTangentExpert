@@ -1,71 +1,63 @@
-
 <!DOCTYPE html>
 <html lang="en">
 <head>
-    <!-- Google tag (gtag.js) -->
-<script async src="https://www.googletagmanager.com/gtag/js?id=G-ZDXHP2GFPJ"></script>
-<script>
-  window.dataLayer = window.dataLayer || [];
-  function gtag(){dataLayer.push(arguments);}
-  gtag('js', new Date());
-
-  gtag('config', 'G-ZDXHP2GFPJ');
-</script>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <meta name="description"
-        content="Engineering and technology projects by TheTangentExpert.">
+  <meta name="description" content="Engineering and technology projects by TheTangentExpert, including electronics experiments, design concepts and learning projects.">
   <title>Projects | TheTangentExpert</title>
   <link rel="icon" href="../assets/favicon.svg" type="image/svg+xml">
   <link rel="stylesheet" href="../style.css">
+  <link rel="stylesheet" href="../pages.css">
 </head>
- 
 <body>
-   <header class="nav">
+  <header class="nav">
     <a class="brand" href="../index.html"><span class="brand-mark"><img src="../assets/icon.png" alt="" width="20" height="20"></span> TheTangentExpert</a>
-    <nav>
-      <a href="../index.html">Home</a>
-      <a href="/index.html">Projects</a>
-      <a href="../about/index.html">About</a>
-      <a href="../support/index.html">Support</a>
-      <a class="nav-cta" href="../contact/index.html">Contact</a>
+    <nav aria-label="Main navigation">
+      <a href="../index.html">Home</a><a href="index.html" aria-current="page">Projects</a><a href="../learning-c/index.html">Learning C</a><a href="../about/index.html">About</a><a href="../support/index.html">Support</a><a class="nav-cta" href="../contact/index.html">Contact</a>
     </nav>
-    <button class="menu" aria-label="Open menu">☰</button>
+    <button class="menu" type="button" aria-label="Open navigation menu" aria-expanded="false">☰</button>
   </header>
 
-
-  <main>
-    <section>
-      <p>ENGINEERING PORTFOLIO</p>
-      <h1>My Projects</h1>
-      <p>
-        Experiments, prototypes and engineering solutions,
-        documented from concept to testing.
-      </p>
+  <main class="page-main">
+    <section class="page-hero">
+      <div class="page-hero-inner">
+        <p class="eyebrow"><span></span> ENGINEERING PORTFOLIO</p>
+        <h1>Ideas become <em>experiments.</em></h1>
+        <p class="lead">A growing collection of builds, prototypes, engineering concepts and software learning. Each entry shows what has been attempted, what has been measured and what still needs work.</p>
+        <div class="detail-banner"><span>HANDS-ON BUILDS</span><span>DESIGN CONCEPTS</span><span>LEARNING PROJECTS</span></div>
+      </div>
     </section>
 
-    <section>
-      <h2>Electronics and Embedded Systems</h2>
- </article>
-        <article class="project">
-          <div class="project-art oscilloscope"><span>02</span><div class="wave">〰〰〰〰〰</div><b>OSCILLOSCOPE<br>LAB</b></div>
-          <div class="project-body">
-            <div class="tags"><span>ELECTRONICS</span><span>ARDUINO</span></div>
-            <h3>DIY Measurement Lab</h3>
-            <p>Used an arduino uno replica to make an oscilloscope for electronics measurements.</p>
-            <a href="./signal_lab/index.html">Read more ↗</a>
-          </div>
-        </article>
+    <div class="page-content">
+      <section class="content-section">
+        <div class="content-heading"><h2>Selected <em>work.</em></h2><p>Projects are labelled by their current stage so that planned ideas are not confused with completed builds.</p></div>
+        <div class="page-project-grid">
+          <article class="page-project-card">
+            <div class="project-art oscilloscope"><span>01</span><div class="wave">〰〰〰〰〰</div><b style="position:absolute;bottom:24px;left:24px;font:11px 'DM Mono',monospace">ARDUINO SIGNAL LAB</b></div>
+            <div class="project-body"><div class="tags"><span>ELECTRONICS</span><span>ARDUINO</span><span>IN PROGRESS</span></div><h3>Arduino Signal Lab</h3><p>A small electronics test bench investigating diode forward voltage and RC charging response using an Arduino, basic components and measurement tools.</p><a href="signal_lab/index.html">Open project notes ↗</a></div>
+          </article>
+          <article class="page-project-card">
+            <div class="project-art filter"><span>02</span><div class="tank">▥<br>▤<br>▦<br>▼</div></div>
+            <div class="project-body"><div class="tags"><span>DESIGN</span><span>MECHANICAL</span><span>CONCEPT</span></div><h3>Water Filtration Design</h3><p>A gravity-fed filtration concept with settling, graded media, activated carbon and a controlled outlet. The design remains a concept until it is built and tested.</p><span class="project-note">Concept / design stage</span></div>
+          </article>
+          <article class="page-project-card">
+            <div class="project-art automation"><span>03</span><div class="gear">⚙</div></div>
+            <div class="project-body"><div class="tags"><span>MECHATRONICS</span><span>PLANNED</span></div><h3>Smart Distance Scanner</h3><p>An upcoming experiment exploring ultrasonic sensing, servo control and distance measurement.</p><span class="project-note">Planned experiment</span></div>
+          </article>
+          <article class="page-project-card">
+            <div class="project-art nodes"><span>04</span><div>int main(void)<br>{ &nbsp; build(); }</div></div>
+            <div class="project-body"><div class="tags"><span>C17</span><span>COMPUTER SCIENCE</span><span>LEARNING</span></div><h3>Computer Science &amp; C Programming</h3><p>A structured 10-module learning path covering C foundations, computer architecture, pointers, data structures, algorithms and systems programming.</p><a href="../learning-c/index.html">View the learning section ↗</a></div>
+          </article>
+        </div>
+      </section>
 
-      <article>
-        <h3>Smart Distance Scanner</h3>
-        <p>
-          An upcoming project exploring ultrasonic sensing,
-          servo control and distance measurement.
-        </p>
-      </article>
-    </section>
+      <section class="content-section">
+        <div class="learning-callout"><div><h3>Every build has a learning trail.</h3><p>Read the experiment notes, view the available diagrams and results, or explore the C programming work in progress.</p></div><a class="button" href="../learning-c/index.html">Explore Learning C ↗</a></div>
+      </section>
+    </div>
   </main>
-   <script src="../script.js"></script>
+
+  <footer class="page-footer"><span>∿ TheTangentExpert</span><span>Built with curiosity · © 2026</span><a href="../index.html">Back home ↑</a></footer>
+  <script src="../script.js"></script>
 </body>
 </html>

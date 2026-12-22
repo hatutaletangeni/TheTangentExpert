@@ -1,165 +1,83 @@
-
 <!DOCTYPE html>
 <html lang="en">
 <head>
-  <!-- Google tag (gtag.js) -->
-<script async src="https://www.googletagmanager.com/gtag/js?id=G-ZDXHP2GFPJ"></script>
-<script>
-  window.dataLayer = window.dataLayer || [];
-  function gtag(){dataLayer.push(arguments);}
-  gtag('js', new Date());
-
-  gtag('config', 'G-ZDXHP2GFPJ');
-</script>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <meta name="description" content="Arduino Signal Lab: investigating diode behaviour, RC charging and experimental electronics measurements.">
   <title>Arduino Signal Lab | TheTangentExpert</title>
+  <link rel="icon" href="../../assets/favicon.svg" type="image/svg+xml">
   <link rel="stylesheet" href="../../style.css">
+  <link rel="stylesheet" href="../../pages.css">
 </head>
 <body>
   <header class="nav">
     <a class="brand" href="../../index.html"><span class="brand-mark"><img src="../../assets/icon.png" alt="" width="20" height="20"></span> TheTangentExpert</a>
-    <nav>
-      <a href="../../index.html">Home</a>
-      <a href="../index.html">Projects</a>
-      <a href="../../about/index.html">About</a>
-      <a href="../../support/index.html">Support</a>
-      <a class="nav-cta" href="../../contact/index.html">Contact</a>
+    <nav aria-label="Main navigation">
+      <a href="../../index.html">Home</a><a href="../index.html" aria-current="page">Projects</a><a href="../../learning-c/index.html">Learning C</a><a href="../../about/index.html">About</a><a href="../../support/index.html">Support</a><a class="nav-cta" href="../../contact/index.html">Contact</a>
     </nav>
-    <button class="menu" aria-label="Open menu">☰</button>
+    <button class="menu" type="button" aria-label="Open navigation menu" aria-expanded="false">☰</button>
   </header>
 
-  <main>
-    <section>
-      <p>ENGINEERING PROJECT / ELECTRONICS</p>
-      <h1>Arduino Signal Lab</h1>
-      <p>
-        Investigating electronic components through circuit analysis,
-        measurements and experimental data.
-      </p>
-      <p><strong>Status:</strong> In progress</p>
+  <main class="page-main">
+    <section class="page-hero">
+      <div class="page-hero-inner">
+        <p class="eyebrow"><span></span> PROJECT 01 / ELECTRONICS</p>
+        <h1>Arduino <em>Signal Lab.</em></h1>
+        <p class="lead">Investigating electronic components through circuit analysis, measurements and experimental data. The aim is to compare theoretical predictions with observed behaviour.</p>
+        <div class="detail-banner"><span class="active">IN PROGRESS</span><span>ARDUINO UNO</span><span>MEASUREMENT &amp; TESTING</span></div>
+      </div>
     </section>
 
-    <section>
-      <h2>Project Overview</h2>
-      <p>
-        The goal is to develop a small electronics test bench using
-        an Arduino Uno, basic electronic components and a multimeter.
-        The experiments investigate circuit behaviour and compare
-        theoretical predictions with measured results.
-      </p>
-    </section>
+    <div class="page-content">
+      <section class="content-section">
+        <div class="content-heading"><h2>Project <em>overview.</em></h2><p>A small electronics test bench built around accessible components and repeatable experiments.</p></div>
+        <div class="page-columns">
+          <div class="page-copy"><p>The goal is to develop a small electronics test bench using an Arduino Uno, basic electronic components and a multimeter. The experiments investigate circuit behaviour and compare theoretical predictions with measured results.</p><p>The current notes cover diode forward voltage and the expected charging response of a resistor-capacitor circuit. Further work will focus on measurement quality, repeatability and documenting the differences between theory and experiment.</p></div>
+          <div class="detail-grid" style="grid-template-columns:1fr">
+            <div class="detail-stat"><strong>0.54 V</strong><span>Recorded diode voltage</span></div>
+            <div class="detail-stat"><strong>10 ms</strong><span>Nominal RC time constant</span></div>
+            <div class="detail-stat"><strong>2</strong><span>Experiments documented</span></div>
+          </div>
+        </div>
+      </section>
 
-    <section>
-      <h2>Objectives</h2>
-      <ul>
-        <li>Investigate the forward voltage of a 1N4001 diode.</li>
-        <li>Measure the charging response of an RC circuit.</li>
-        <li>Collect voltage data using the Arduino.</li>
-        <li>Compare experimental results with circuit theory.</li>
-        <li>Identify sources of error and possible improvements.</li>
-      </ul>
-    </section>
+      <section class="content-section">
+        <div class="content-heading"><h2>Objectives and <em>equipment.</em></h2><p>What the current setup is intended to investigate.</p></div>
+        <div class="content-grid">
+          <article class="content-card"><p class="eyebrow">OBJECTIVES</p><h3>Experiments</h3><ul><li>Investigate the forward voltage of a 1N4001 diode.</li><li>Measure the charging response of an RC circuit.</li><li>Collect voltage data using the Arduino.</li><li>Compare experimental results with circuit theory.</li><li>Identify sources of error and possible improvements.</li></ul></article>
+          <article class="content-card"><p class="eyebrow">COMPONENTS</p><h3>Bench equipment</h3><ul><li>Arduino Uno</li><li>1N4001 rectifier diode</li><li>10 kΩ resistor</li><li>1 µF capacitor</li><li>Digital multimeter</li><li>Arduino data logging and serial tools</li></ul><p style="margin-top:14px">Additional resistors and a 741CN operational amplifier may be used in separate experiments after checking circuit design and operating limits.</p></article>
+        </div>
+      </section>
 
-    <section>
-      <h2>Components and Equipment</h2>
-      <ul>
-        <li>Arduino Uno</li>
-        <li>1N4001 rectifier diode</li>
-        <li>10 kΩ resistor</li>
-        <li>1 µF capacitor</li>
-        <li>Digital multimeter</li>
-        <li>Arduino data logging and serial tools</li>
-      </ul>
-      <p>
-        Additional resistors and the 741CN operational amplifier
-        may be used in separate experiments after their circuits
-        and operating limitations are checked.
-      </p>
-    </section>
+      <section class="content-section">
+        <div class="content-heading"><h2>Experiment 01 — <em>Diode test.</em></h2><p>Forward-bias behaviour with a series resistor.</p></div>
+        <div class="page-copy"><p>A forward-biased diode is tested with a series resistor. The voltage across the diode is measured and the current is estimated using Ohm's law.</p><p><strong>Calculation:</strong> I = (Vsupply − Vdiode) / R</p><p><strong>Recorded values:</strong> Vd = 0.54 V, Vs = 5.05 V, and estimated Id = 0.451 mA.</p></div>
+      </section>
 
-    <section>
-      <h2>Experiment 1: Diode Characterisation</h2>
-      <p>
-        A forward-biased diode is tested with a series resistor.
-        The voltage across the diode is measured and the current
-        is estimated using Ohm's law.
-      </p>
-      <p><strong>Calculation:</strong></p>
-      <p>
-        I = (Vsupply - Vdiode) / R
-      </p>
-      <p>
-        Vd=0.54 V
-        Vs=5.05 V
-        Id =0.451 mA
-      </p>
-    </section>
+      <section class="content-section">
+        <div class="content-heading"><h2>Experiment 02 — <em>RC response.</em></h2><p>Observing how capacitor voltage changes over time.</p></div>
+        <div class="page-copy"><p>A resistor and capacitor are used to investigate how capacitor voltage changes during charging.</p><p><strong>Time constant:</strong> τ = RC</p><p>For a 10 kΩ resistor and a 1 µF capacitor, the nominal time constant is 10 ms.</p><p><strong>Theoretical charging equation:</strong> Vc(t) = Vs(1 − e<sup>−t/RC</sup>)</p><p>The measured response will be compared with the theoretical curve, accounting for sampling rate, component tolerance and measurement limitations.</p></div>
+      </section>
 
-    <section>
-      <h2>Experiment 2: RC Charging Response</h2>
-      <p>
-        A resistor and capacitor are used to investigate how
-        capacitor voltage changes over time.
-      </p>
-      <p><strong>Time constant:</strong></p>
-      <p>τ = RC</p>
-      <p>
-        For a 10 kΩ resistor and a 1 µF capacitor, the nominal
-        time constant is 10 ms.
-      </p>
-      <p><strong>Theoretical charging equation:</strong></p>
-      <p>Vc(t) = Vs(1 - e^(-t/RC))</p>
-      <p>
-        The measured response will be compared with the theoretical
-        curve, accounting for sampling rate, component tolerance
-        and measurement limitations.
-      </p>
-    </section>
+      <section class="content-section">
+        <div class="content-heading"><h2>Diagrams and <em>results.</em></h2><p>Available circuit documentation and experimental output.</p></div>
+        <div class="photo-grid">
+          <figure><img src="D_F_V_schem.png" alt="Tinkercad schematic for the diode forward-voltage experiment"><figcaption>Diode forward-voltage experiment — circuit schematic</figcaption></figure>
+          <figure><img src="Diode_forward_voltage.png" alt="Recorded diode forward-voltage experiment results"><figcaption>Diode forward-voltage — recorded results</figcaption></figure>
+        </div>
+      </section>
 
-    <section>
-      <h2>Build Photographs and Circuit Diagrams</h2>
-      <p>
-        Schematic taken from Tinkercad.
-      </p>
-      
- <img src="./D_F_V_schem.png" alt="Arduino Signal Lab experimental circuit" style="max-width:100%;height:auto;display:block">
-      
-    </section>
-
-    <section>
-      <h2>Results and Analysis</h2>
-      <p>
-        Experimental measurements.
-      </p>
-   <img src="./Diode_forward_voltage.png" alt="Arduino Signal Lab experimental circuit" style="max-width:100%;height:auto;display:block">
-    </section>
-
-    <section>
-      <h2>Challenges and Improvements</h2>
-      <ul>
-        <li>Investigate measurement resolution and sampling rate.</li>
-        <li>Check resistor and capacitor tolerances.</li>
-        <li>Improve wiring and repeatability.</li>
-        <li>Compare results with independent multimeter readings.</li>
-      </ul>
-    </section>
-
-    <section>
-      <h2>What Comes Next?</h2>
-      <p>
-        Future experiments may explore diode rectification,
-        signal conditioning and basic operational-amplifier
-        circuits where the supply and component limitations permit.
-      </p>
-      <a href="../index.html">← Back to all projects</a>
-    </section>
+      <section class="content-section">
+        <div class="content-heading"><h2>Challenges and <em>next steps.</em></h2><p>The next iteration is focused on improving the quality of the measurements.</p></div>
+        <div class="content-grid">
+          <article class="content-card"><h3>Challenges to investigate</h3><ul><li>Measurement resolution and sampling rate.</li><li>Resistor and capacitor tolerances.</li><li>Wiring quality and repeatability.</li><li>Differences between Arduino readings and multimeter readings.</li></ul></article>
+          <article class="content-card dark"><h3>What comes next?</h3><p>Future experiments may explore diode rectification, signal conditioning and basic operational-amplifier circuits where the supply and component limitations permit.</p><a href="../index.html">← Back to all projects</a></article>
+        </div>
+      </section>
+    </div>
   </main>
 
-  <footer>
-    <p>&copy; 2026 TheTangentExpert</p>
-  </footer>
+  <footer class="page-footer"><span>∿ TheTangentExpert</span><span>Built with curiosity · © 2026</span><a href="../index.html">All projects ↑</a></footer>
   <script src="../../script.js"></script>
 </body>
 </html>

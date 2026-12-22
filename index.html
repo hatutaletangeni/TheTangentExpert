@@ -1,33 +1,27 @@
 <!DOCTYPE html>
 <html lang="en">
 <head>
-  <!-- Google tag (gtag.js) -->
-<script async src="https://www.googletagmanager.com/gtag/js?id=G-ZDXHP2GFPJ"></script>
-<script>
-  window.dataLayer = window.dataLayer || [];
-  function gtag(){dataLayer.push(arguments);}
-  gtag('js', new Date());
-
-  gtag('config', 'G-ZDXHP2GFPJ');
-</script>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <meta name="description" content="TheTangentExpert — engineering, experiments, software and projects by Tangeni.">
+  <meta name="description" content="TheTangentExpert — engineering, experiments, software, learning and things worth building by Tangeni Hatutale.">
+  <meta name="theme-color" content="#f1f0e9">
   <title>TheTangentExpert | Engineering in Motion</title>
   <link rel="icon" href="assets/icon.png" type="image/png">
   <link rel="stylesheet" href="style.css">
+  <link rel="stylesheet" href="pages.css">
 </head>
 <body>
   <header class="nav">
     <a class="brand" href="/index.html"><span class="brand-mark"><img src="/assets/icon.png" alt="" width="20" height="20"></span> TheTangentExpert</a>
-    <nav>
-      <a href="/index.html">Home</a>
+    <nav aria-label="Main navigation">
+      <a href="/index.html" aria-current="page">Home</a>
       <a href="/projects/index.html">Projects</a>
+      <a href="/learning-c/index.html">Learning C</a>
       <a href="/about/index.html">About</a>
       <a href="/support/index.html">Support</a>
       <a class="nav-cta" href="/contact/index.html">Contact</a>
     </nav>
-    <button class="menu" aria-label="Open menu">☰</button>
+    <button class="menu" type="button" aria-label="Open navigation menu" aria-expanded="false">☰</button>
   </header>
 
   <main id="top">
@@ -36,10 +30,10 @@
       <div class="hero-copy">
         <p class="eyebrow"><span></span> ENGINEERING · CODE · EXPERIMENTS</p>
         <h1>I build things.<br><em>Then I make them better.</em></h1>
-        <p class="hero-text">TheTangentExpert is my corner of the internet for engineering projects, software experiments, ideas, and things worth building.</p>
+        <p class="hero-text">TheTangentExpert is my corner of the internet for engineering projects, software experiments, ideas, learning notes and things worth building.</p>
         <div class="actions">
-          <a class="button primary" href="projects/index.html">Explore projects <span>↗</span></a>
-          <a class="button ghost" href="/contact/index.html">Get in touch</a>
+          <a class="button primary" href="/projects/index.html">Explore projects <span>↗</span></a>
+          <a class="button ghost" href="/learning-c/index.html">Explore Learning C</a>
         </div>
       </div>
       <div class="hero-card">
@@ -48,42 +42,84 @@
 <span class="accent">TheTangentExpert</span>
 
 <span class="muted">$</span> current_status
-<span class="ok">BUILDING ▮</span>
+<span class="ok">BUILDING + LEARNING ▮</span>
 
 <span class="muted">$</span> interests
 engineering
-automation
 software
 electronics
+problem-solving
 <span class="accent">learning by making</span>
 
-<span class="muted">$</span> next_project
+<span class="muted">$</span> next_step
 <span class="cursor">█</span></pre>
       </div>
       <div class="scroll-note">SCROLL TO EXPLORE <span>↓</span></div>
     </section>
 
     <section class="ticker" aria-label="Topics">
-      <div>MECHANICAL ENGINEERING</div><span>✦</span><div>SOFTWARE</div><span>✦</span><div>ELECTRONICS</div><span>✦</span><div>AUTOMATION</div><span>✦</span><div>EXPERIMENTS</div>
+      <div>MECHANICAL ENGINEERING</div><span>✦</span><div>SOFTWARE</div><span>✦</span><div>ELECTRONICS</div><span>✦</span><div>AUTOMATION</div><span>✦</span><div>COMPUTER SCIENCE</div>
+    </section>
+
+    <section id="currently-working-on" class="section work-section">
+      <div class="section-head">
+        <div>
+          <p class="eyebrow">01 / CURRENTLY WORKING ON</p>
+          <h2>Ideas in <em>progress.</em></h2>
+        </div>
+        <p class="section-intro">A live snapshot of what is being studied, tested and improved. This list will grow as experiments turn into documented work.</p>
+      </div>
+      <div class="work-grid">
+        <article class="work-card work-card-featured">
+          <div class="work-card-top"><span class="work-index">01</span><span class="status-pill">IN PROGRESS</span></div>
+          <p class="eyebrow">COMPUTER SCIENCE · C17</p>
+          <h3>Learning C</h3>
+          <p>Working through a structured Computer Science and C Programming course, from C foundations and memory to data structures, algorithms and systems programming.</p>
+          <div class="work-meta"><span>10 learning modules</span><span>24-week study plan</span></div>
+          <a href="/learning-c/index.html">View learning log <span>↗</span></a>
+        </article>
+        <article class="work-card">
+          <div class="work-card-top"><span class="work-index">02</span><span class="status-pill">IN PROGRESS</span></div>
+          <p class="eyebrow">ELECTRONICS · ARDUINO</p>
+          <h3>Arduino Signal Lab</h3>
+          <p>Testing diode behaviour and RC charging, recording measurements and comparing results with circuit theory.</p>
+          <a href="/projects/signal_lab/index.html">Explore the experiment <span>↗</span></a>
+        </article>
+        <article class="work-card">
+          <div class="work-card-top"><span class="work-index">03</span><span class="status-pill status-neutral">ONGOING</span></div>
+          <p class="eyebrow">PORTFOLIO · DOCUMENTATION</p>
+          <h3>Building the lab archive</h3>
+          <p>Improving this website so engineering projects, experiments, code and learning resources are easy to explore.</p>
+          <a href="/projects/index.html">Browse the archive <span>↗</span></a>
+        </article>
+      </div>
     </section>
 
     <section id="projects" class="section projects">
       <div class="section-head">
         <div>
-          <p class="eyebrow">01 / SELECTED WORK</p>
+          <p class="eyebrow">02 / SELECTED WORK</p>
           <h2>Things I've been <em>building.</em></h2>
         </div>
-        <p class="section-intro">A growing archive of engineering builds, software, experiments and ideas. Replace these cards with your real work as you publish it.</p>
+        <p class="section-intro">A growing archive of engineering builds, software, experiments and ideas. Each project is documented according to its actual stage of development.</p>
       </div>
-
+      <div class="project-grid">
+        <article class="project featured">
+          <div class="project-art nodes"><span>01</span><div>● ── ● ── ●<br>│　 ╲　 │<br>● ── ● ── ●</div></div>
+          <div class="project-body">
+            <div class="tags"><span>ELECTRONICS</span><span>ARDUINO</span><span>MEASUREMENT</span></div>
+            <h3>Arduino Signal Lab</h3>
+            <p>A practical electronics test bench exploring diode forward voltage, RC charging response and experimental measurement.</p>
+            <a href="/projects/signal_lab/index.html">Open project notes ↗</a>
+          </div>
         </article>
         <article class="project">
           <div class="project-art oscilloscope"><span>02</span><div class="wave">〰〰〰〰〰</div><b>OSCILLOSCOPE<br>LAB</b></div>
           <div class="project-body">
             <div class="tags"><span>ELECTRONICS</span><span>ARDUINO</span></div>
-            <h3>DIY Measurement Lab</h3>
-            <p>Turning simple components and an Arduino into a practical electronics measurement and experimentation setup.</p>
-            <a href="#contact">Read more ↗</a>
+            <h3>DIY Measurement Setup</h3>
+            <p>Using an Arduino Uno replica as a simple oscilloscope for electronics measurements and hands-on experimentation.</p>
+            <a href="/projects/signal_lab/index.html">Read the lab notes ↗</a>
           </div>
         </article>
         <article class="project">
@@ -91,59 +127,61 @@ electronics
           <div class="project-body">
             <div class="tags"><span>DESIGN</span><span>ENGINEERING</span></div>
             <h3>Water Filtration Design</h3>
-            <p>A gravity-fed filtration concept with settling, graded media, activated carbon and a controlled outlet.</p>
-            <a href="#contact">View design ↗</a>
+            <p>A gravity-fed filtration concept using settling, graded media, activated carbon and a controlled outlet.</p>
+            <span class="project-note">Concept / design stage</span>
           </div>
         </article>
         <article class="project">
           <div class="project-art automation"><span>04</span><div class="gear">⚙</div></div>
           <div class="project-body">
             <div class="tags"><span>AUTOMATION</span><span>MECHATRONICS</span></div>
-            <h3>Next Build</h3>
-            <p>The next experiment is intentionally blank. Follow along as an idea becomes a working machine.</p>
-            <a href="#contact">Suggest an idea ↗</a>
+            <h3>Smart Distance Scanner</h3>
+            <p>An upcoming build exploring ultrasonic sensing, servo control and distance measurement.</p>
+            <span class="project-note">Planned experiment</span>
           </div>
         </article>
       </div>
+      <div class="section-action"><a class="button ghost" href="/projects/index.html">View all projects <span>↗</span></a></div>
     </section>
 
     <section id="about" class="section about">
-      <div class="about-number">02</div>
+      <div class="about-number">03</div>
       <div class="about-copy">
         <p class="eyebrow">ABOUT THE EXPERIMENT</p>
         <h2>Curiosity is a <em>technical skill.</em></h2>
-        <p>I’m TheTangentExpert — an engineering student and builder interested in the space where physical systems, code and practical problem-solving meet.</p>
-        <p>This site is part portfolio, part laboratory notebook, and eventually a place where I can offer things I've built — from digital products and engineering resources to services and original projects.</p>
+        <p>I'm Tangeni Hatutale — a student and builder interested in the space where engineering, electronics, code and practical problem-solving meet.</p>
+        <p>This site is part portfolio, part laboratory notebook: a place to document the process, share useful resources and show how ideas develop through testing and iteration.</p>
         <div class="stats">
           <div><strong>∞</strong><span>Ideas to test</span></div>
           <div><strong>01</strong><span>Rule: keep building</span></div>
           <div><strong>100%</strong><span>Curiosity driven</span></div>
         </div>
+        <a class="about-link" href="/about/index.html">More about the approach ↗</a>
       </div>
     </section>
 
-    <section id="support" class="support">
+    <section class="support">
       <div class="support-inner">
         <div>
-          <p class="eyebrow">03 / SUPPORT THE LAB</p>
+          <p class="eyebrow">04 / SUPPORT THE LAB</p>
           <h2>Help fund the <em>next experiment.</em></h2>
-          <p>If something here helped you, entertained you, or made you want to build something yourself, you can support the work. Donations will go toward components, tools, hosting and future projects.</p>
+          <p>Support helps make room for components, tools, hosting and future builds. If you would like to collaborate, contribute equipment or discuss supporting an experiment, get in touch.</p>
         </div>
-        <a class="button light" href="mailto:hello@actuation.site?subject=Support%20TheTangentExpert">Support the work ↗</a>
+        <a class="button light" href="/support/index.html">Ways to support ↗</a>
       </div>
     </section>
 
     <section id="contact" class="section contact">
       <div>
-        <p class="eyebrow">04 / CONTACT</p>
+        <p class="eyebrow">05 / CONTACT</p>
         <h2>Have an idea?<br><em>Let's build it.</em></h2>
       </div>
       <div class="contact-card">
         <p>For collaborations, projects, opportunities, engineering discussions or just a good idea:</p>
         <a class="email" href="mailto:hello@actuation.site">hello@actuation.site</a>
         <div class="contact-links">
-          <a href="https://www.linkedin.com/" target="_blank" rel="noopener">LinkedIn ↗</a>
-          <a href="https://github.com/" target="_blank" rel="noopener">GitHub ↗</a>
+          <a href="https://github.com/hatutaletangeni" target="_blank" rel="noopener noreferrer">GitHub ↗</a>
+          <a href="/contact/index.html">Contact details ↗</a>
         </div>
       </div>
     </section>
